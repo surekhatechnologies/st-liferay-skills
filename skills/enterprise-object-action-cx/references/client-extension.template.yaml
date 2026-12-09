@@ -1,0 +1,16 @@
+assemble:
+    - fromTask: bootJar
+
+ent-ua-object-action-agent:
+    .serviceAddress: localhost:8081
+    .serviceScheme: http
+    name: Enterprise Object Action User Agent
+    scopes:
+        - Liferay.Headless.Admin.Workflow.everything
+    type: oAuthApplicationUserAgent
+
+ent-oa-object-action-handler:
+    name: Enterprise Object Action Handler
+    oAuth2ApplicationExternalReferenceCode: ent-ua-object-action-agent
+    resourcePath: /o/c/actions/replace-with-action-name
+    type: objectAction

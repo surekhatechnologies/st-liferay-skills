@@ -1,0 +1,13 @@
+{
+  "name": "liferay-skills-demo",
+  "owner": {
+    "name": "Surekha Technologies Pvt. Ltd."
+  },
+  "plugins": [
+    {
+      "name": "liferay-skills-demo",
+      "source": "./",
+      "description": "Demo plugin: Liferay coding standards, scored code review, and an Object Action client extension example."
+    }
+  ]
+}
