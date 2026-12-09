@@ -1,0 +1,5 @@
+{
+  "name": "liferay-skills-demo",
+  "description": "Demo plugin: Liferay coding standards (Java, MVC portlets, client extensions), a scored code review, and an Object Action client extension example.",
+  "version": "0.2.0"
+}
